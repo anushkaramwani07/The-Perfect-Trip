@@ -259,3 +259,14 @@ body > main > nav .intro {
     outline: 4px solid #42685A;
     outline-offset: 4px;
 }
+
+.vibe-option.selected {
+    outline: 4px solid #42685A;
+    outline-offset: 4px;
+}
+
+.build-button {
+    border: none;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+}
