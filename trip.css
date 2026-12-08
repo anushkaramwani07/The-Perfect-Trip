@@ -11,8 +11,6 @@ body {
     color: #263C35;
 }
 
-/* HEADER */
-
 header {
     display: flex;
     justify-content: space-between;
@@ -142,24 +140,16 @@ body > main > nav .intro {
     flex-wrap: wrap;
 }
 
-.duration-option {
-    width: 250px;
-    min-height: 130px;
-    background-color: #E9E0D9;
-    border-radius: 12px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 20px;
-    cursor: pointer;
-    transition: 0.3s ease;
-}
-
 .duration-option:hover {
     background-color: #D9C7AD;
-    transform: translateY(-5px);
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(45, 60, 53, 0.15);
+}
+
+.vibe-option:hover {
+    background-color: #D9C7AD;
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(38, 60, 53, 0.15);
 }
 
 .duration-option h3 {
@@ -260,4 +250,12 @@ body > main > nav .intro {
     transform: scale(1.05);
 }
 
+.destination-card.selected {
+    outline: 4px solid #42685A;
+    outline-offset: 4px;
+}
 
+.duration-option.selected {
+    outline: 4px solid #42685A;
+    outline-offset: 4px;
+}
