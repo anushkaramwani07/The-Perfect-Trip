@@ -270,3 +270,14 @@ body > main > nav .intro {
     cursor: pointer;
     font-family: Arial, sans-serif;
 }
+
+.my-trip {
+    text-align: center;
+    padding: 60px 30px;
+}
+
+#trip-summary {
+    margin: 40px auto;
+    max-width: 600px;
+    line-height: 1.8;
+}
