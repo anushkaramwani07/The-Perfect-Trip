@@ -8,7 +8,6 @@ destinations.forEach(card => {
     });
 });
 
-
 // ONE TRIP DURATION
 
 const durations = document.querySelectorAll(".duration-option");
